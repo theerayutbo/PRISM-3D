@@ -14,3 +14,7 @@ Each variant includes its editable KiCad board, generator, footprint library tab
 **Status:** DRC verified, no physical build, electrical bench validation, assembly quote or factory engineering review yet. Confirm exact connector footprints, stock and bottom-side placement before authorizing manufacture. Small double-sided Compact assemblies require factory-approved panelization. The SMA-M part had low stock at the time of design; the sourcing guidance is in its README.
 
 For RX, remove coil-wire enamel and use appropriate short pigtails when the wire is too fine for the screw terminal. Check continuity and isolation. For TX, use a suitable current-limiting and current-measurement circuit; the adapter is not a current driver. Keep metal connectors outside the imaging region and recalibrate background with the actual geometry.
+
+## Receiver switching
+
+[PRISM-MUX8](prism-mux8/) is the selected one-Red-Pitaya TDM architecture and offline scan plan; hardware PCB and live driver remain unvalidated.
