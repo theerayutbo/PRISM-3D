@@ -1,0 +1,35 @@
+{
+  "rx_diameter_mm": {
+    "inner": 70,
+    "outer": 100
+  },
+  "tx_diameter_mm": {
+    "inner": 35,
+    "outer": 50
+  },
+  "coil_plane_gap_mm": 0,
+  "assumption": "coaxial ideal equal-weight filaments; unknown physical turns; tiny isotropic target",
+  "results": [
+    {
+      "sample_z_mm": 5,
+      "peak_abs_x_mm": 15.5,
+      "center_over_peak_abs": 0.7307301624370318,
+      "peak_relative_to_global": 1.0,
+      "sign_change": true
+    },
+    {
+      "sample_z_mm": 10,
+      "peak_abs_x_mm": 10.5,
+      "center_over_peak_abs": 0.9653286313147995,
+      "peak_relative_to_global": 0.5651605666103453,
+      "sign_change": false
+    },
+    {
+      "sample_z_mm": 20,
+      "peak_abs_x_mm": 0.0,
+      "center_over_peak_abs": 1.0,
+      "peak_relative_to_global": 0.22424316712813833,
+      "sign_change": false
+    }
+  ]
+}
