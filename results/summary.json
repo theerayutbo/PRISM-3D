@@ -1,0 +1,48 @@
+{
+  "model": "isolated sphere dipoles; synthetic only",
+  "seed": 42,
+  "trials_per_material": 5,
+  "noise_relative_rms": 0.01,
+  "position_jitter_m": 0.00025,
+  "grid_pitch_m": 0.008,
+  "candidate_radius_m": 0.002,
+  "summary": {
+    "one_face_30f": {
+      "spatial_measurements": 49,
+      "frequencies": 30,
+      "numerical_spatial_rank_1e-3": 49,
+      "material_accuracy": 1.0,
+      "mean_voxel_iou": 0.0,
+      "mean_relative_residual": 0.009950281552754094
+    },
+    "three_faces_30f": {
+      "spatial_measurements": 147,
+      "frequencies": 30,
+      "numerical_spatial_rank_1e-3": 127,
+      "material_accuracy": 1.0,
+      "mean_voxel_iou": 0.36444444444444446,
+      "mean_relative_residual": 0.00995047176802988
+    },
+    "six_faces_1f": {
+      "spatial_measurements": 294,
+      "frequencies": 1,
+      "numerical_spatial_rank_1e-3": 218,
+      "material_accuracy": 1.0,
+      "mean_voxel_iou": 0.4400000000000001,
+      "mean_relative_residual": 0.007957004749555274
+    },
+    "six_faces_30f": {
+      "spatial_measurements": 294,
+      "frequencies": 30,
+      "numerical_spatial_rank_1e-3": 218,
+      "material_accuracy": 1.0,
+      "mean_voxel_iou": 0.6266666666666666,
+      "mean_relative_residual": 0.009941790455245906
+    }
+  },
+  "radius_conductivity_ambiguity": {
+    "copper_radius_m": 0.002,
+    "brass_radius_m": 0.0038078865529319545,
+    "normalized_spectral_difference": 2.2358709774026024e-16
+  }
+}
