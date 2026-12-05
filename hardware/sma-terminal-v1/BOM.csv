@@ -1,0 +1,3 @@
+Reference,Quantity,Part,Description,Footprint
+J1,1,Amphenol RF 132134,Vertical SMA female jack through-hole,Connector_Coaxial:SMA_Amphenol_132134_Vertical
+J2,1,MaiXu MX126-5.0-02P,Two-position screw terminal 5.00 mm pitch,TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm

@@ -29,6 +29,10 @@ python plot_results.py
 
 See `results/summary.json`, `results/trials.csv` and `RESEARCH.md`. A fixed 8 mm reconstruction grid is not an 8 mm demonstrated spatial resolution. A small residual does not prove correct geometry. Even ideal homogeneous sphere spectra can be ambiguous in conductivity and radius when absolute gain is unknown. More frequencies do not increase the spatial rank of this separable model. The eventual solid-metal inverse problem is nonlinear and requires further validation.
 
+## Hardware designs
+
+See [hardware/](hardware/) for the SMA coil breakout V1, Compact V2 and separate male/female PCBA variants, including KiCad source, Gerber/drill files, BOM/CPL, renders and fabrication notes. These are untested prototypes with DRC verification, not production-qualified hardware.
+
 ## Research references
 
 - Dingley & Soleimani (2021), [Multi-Frequency Magnetic Induction Tomography System and Algorithm for Imaging Metallic Objects](https://doi.org/10.3390/s21113671).
